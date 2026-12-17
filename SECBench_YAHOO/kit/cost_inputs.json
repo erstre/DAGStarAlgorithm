@@ -1,0 +1,49 @@
+{
+ "unit": "ms per tuple, fastest framework (Java) per operator and device type",
+ "processing": {
+  "a8": {
+   "sink": 0.0032500000000000003,
+   "aggregation": 0.0038900000000000002,
+   "join": 0.0085,
+   "map": 0.00335,
+   "redis-source": 0.0032500000000000003,
+   "filter": 0.00326,
+   "source": 0.0032500000000000003
+  },
+  "rpi3": {
+   "sink": 0.00095,
+   "aggregation": 0.00093,
+   "join": 0.0015,
+   "map": 0.00096,
+   "redis-source": 0.00095,
+   "filter": 0.00098,
+   "source": 0.00095
+  }
+ },
+ "workflow_edges": [
+  [
+   "source",
+   "filter"
+  ],
+  [
+   "filter",
+   "map"
+  ],
+  [
+   "map",
+   "join"
+  ],
+  [
+   "redis-source",
+   "join"
+  ],
+  [
+   "join",
+   "aggregation"
+  ],
+  [
+   "aggregation",
+   "sink"
+  ]
+ ]
+}

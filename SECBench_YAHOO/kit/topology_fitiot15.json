@@ -1,0 +1,181 @@
+{
+ "nodes": [
+  {
+   "id": "a8-119.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-126.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-13.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-134.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-137.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-150.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-153.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-165.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-171.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-183.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-190.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-200.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-48.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "a8-81.grenoble",
+   "type": "a8",
+   "cpu": 0.3,
+   "memory": "256m"
+  },
+  {
+   "id": "rpi3-5.grenoble.cloud",
+   "type": "rpi3",
+   "cpu": 1.0,
+   "memory": "1g"
+  }
+ ],
+ "links": [
+  {
+   "a": "rpi3-5.grenoble.cloud",
+   "b": "a8-126.grenoble",
+   "latency_ms": 0.611,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "rpi3-5.grenoble.cloud",
+   "b": "a8-183.grenoble",
+   "latency_ms": 0.798,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-126.grenoble",
+   "b": "a8-153.grenoble",
+   "latency_ms": 0.666,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-126.grenoble",
+   "b": "a8-13.grenoble",
+   "latency_ms": 0.634,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-183.grenoble",
+   "b": "a8-171.grenoble",
+   "latency_ms": 0.727,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-183.grenoble",
+   "b": "a8-165.grenoble",
+   "latency_ms": 0.62,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-153.grenoble",
+   "b": "a8-200.grenoble",
+   "latency_ms": 0.777,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-153.grenoble",
+   "b": "a8-134.grenoble",
+   "latency_ms": 0.626,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-13.grenoble",
+   "b": "a8-137.grenoble",
+   "latency_ms": 0.954,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-13.grenoble",
+   "b": "a8-150.grenoble",
+   "latency_ms": 0.483,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-171.grenoble",
+   "b": "a8-119.grenoble",
+   "latency_ms": 0.881,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-171.grenoble",
+   "b": "a8-48.grenoble",
+   "latency_ms": 0.459,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-165.grenoble",
+   "b": "a8-81.grenoble",
+   "latency_ms": 0.455,
+   "bandwidth_mbps": 100
+  },
+  {
+   "a": "a8-165.grenoble",
+   "b": "a8-190.grenoble",
+   "latency_ms": 0.682,
+   "bandwidth_mbps": 100
+  }
+ ],
+ "routing": "tree (single path between any two nodes)"
+}

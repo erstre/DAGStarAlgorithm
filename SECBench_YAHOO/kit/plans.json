@@ -1,0 +1,882 @@
+{
+ "workflow": "YAHOO (source, redis-source, filter, map, join, aggregation, sink)",
+ "network": "FIT IoT-LAB Grenoble, 15 devices",
+ "note": "Baseline plans (Governor, SpringRelax, APEROL) to be appended as B1-B3, see PROTOCOL.md step 2",
+ "plans": [
+  {
+   "plan_id": "P01",
+   "group": "optimal (DAG*)",
+   "estimated_cost_ms": 0.00627,
+   "placement": {
+    "sink": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "join": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "map": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P02",
+   "group": "low",
+   "estimated_cost_ms": 2.0235000000000003,
+   "placement": {
+    "sink": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P03",
+   "group": "low",
+   "estimated_cost_ms": 3.17153,
+   "placement": {
+    "sink": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P04",
+   "group": "low",
+   "estimated_cost_ms": 3.8565,
+   "placement": {
+    "sink": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P05",
+   "group": "low",
+   "estimated_cost_ms": 4.3365,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P06",
+   "group": "low",
+   "estimated_cost_ms": 4.841500000000002,
+   "placement": {
+    "sink": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P07",
+   "group": "low",
+   "estimated_cost_ms": 5.2472,
+   "placement": {
+    "sink": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P08",
+   "group": "low",
+   "estimated_cost_ms": 5.574500000000001,
+   "placement": {
+    "sink": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P09",
+   "group": "low",
+   "estimated_cost_ms": 5.898110000000001,
+   "placement": {
+    "sink": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "map": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P10",
+   "group": "medium",
+   "estimated_cost_ms": 6.550850000000001,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "join": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "map": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-119.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P11",
+   "group": "medium",
+   "estimated_cost_ms": 7.4735000000000005,
+   "placement": {
+    "sink": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P12",
+   "group": "medium",
+   "estimated_cost_ms": 8.2542,
+   "placement": {
+    "sink": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P13",
+   "group": "medium",
+   "estimated_cost_ms": 8.9772,
+   "placement": {
+    "sink": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P14",
+   "group": "medium",
+   "estimated_cost_ms": 9.664499999999999,
+   "placement": {
+    "sink": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P15",
+   "group": "medium",
+   "estimated_cost_ms": 10.344220000000002,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-119.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P16",
+   "group": "medium",
+   "estimated_cost_ms": 11.0225,
+   "placement": {
+    "sink": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-165.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P17",
+   "group": "medium",
+   "estimated_cost_ms": 11.736500000000001,
+   "placement": {
+    "sink": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-183.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P18",
+   "group": "high",
+   "estimated_cost_ms": 12.272499999999999,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P19",
+   "group": "high",
+   "estimated_cost_ms": 12.655499999999998,
+   "placement": {
+    "sink": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P20",
+   "group": "high",
+   "estimated_cost_ms": 13.07854,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-119.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P21",
+   "group": "high",
+   "estimated_cost_ms": 13.546500000000002,
+   "placement": {
+    "sink": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-13.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P22",
+   "group": "high",
+   "estimated_cost_ms": 14.0865,
+   "placement": {
+    "sink": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-137.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-200.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P23",
+   "group": "high",
+   "estimated_cost_ms": 14.7352,
+   "placement": {
+    "sink": {
+     "device": "rpi3-5.grenoble.cloud",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-48.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P24",
+   "group": "high",
+   "estimated_cost_ms": 15.556500000000002,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-153.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-126.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-171.grenoble",
+     "framework": "java"
+    }
+   }
+  },
+  {
+   "plan_id": "P25",
+   "group": "high",
+   "estimated_cost_ms": 16.8595,
+   "placement": {
+    "sink": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "aggregation": {
+     "device": "a8-190.grenoble",
+     "framework": "java"
+    },
+    "join": {
+     "device": "a8-81.grenoble",
+     "framework": "java"
+    },
+    "map": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    },
+    "redis-source": {
+     "device": "a8-134.grenoble",
+     "framework": "java"
+    },
+    "filter": {
+     "device": "a8-119.grenoble",
+     "framework": "java"
+    },
+    "source": {
+     "device": "a8-150.grenoble",
+     "framework": "java"
+    }
+   }
+  }
+ ]
+}

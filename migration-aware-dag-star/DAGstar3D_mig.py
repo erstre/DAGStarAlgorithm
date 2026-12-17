@@ -1074,8 +1074,6 @@ while True:
 	counter_heapQ = 1
 	heapq.heappush(queue_of_plans, (100000000000000, counter_heapQ, graph_start))
 	graph_start.set_counterQ(counter_heapQ)
-	#############################################################
-	#############################################################
-	#############################################################
+
 
 print("Terminating A*-alike simulation...")

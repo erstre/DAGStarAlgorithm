@@ -95,7 +95,7 @@ If you use this work, please cite it as follows:
 
 ## Authors
 
-- [Errikos Streviniotis](https://www.linkedin.com/in/errikos-streviniotis/): estreviniotis [.at] tuc.gr
+- Errikos Streviniotis: estreviniotis [.at] tuc.gr
 - Dimitrios Banelas: dbanelas [.at] tuc.gr
 - Nikos Giatrakos: ngiatrakos [.at] tuc.gr
 - Antonios Deligiannakis: adeli [.at] softnet.tuc.gr

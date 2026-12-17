@@ -1,0 +1,6 @@
+typing_extensions
+highspy
+numpy
+pandas
+matplotlib
+openpyxl

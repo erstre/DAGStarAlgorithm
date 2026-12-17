@@ -916,12 +916,6 @@ while True:
 					added_flag = True
 					break
 
-		##############################################################
-		# If we want to have a priority queue with fixed size. NO GUARANTEE FOR OPTIMALITY
-		# queue_of_plans = queue_of_plans[:500]
-		# print(f"The size of queue currently is -----> {len(queue_of_plans)} ...")
-		##############################################################
-
 	# Print the number of iterations that we performed in order to find the optimal solution
 	print("\n=================================================================================================")
 	print(f"We performed {counter} iterations in order to discover the optimal solution...")
